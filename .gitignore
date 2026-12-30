@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.darkest_world/
+*.svg
+*.pbm
